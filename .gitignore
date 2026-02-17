@@ -1,0 +1,8 @@
+*
+
+# Conserver `.gitignore` lui-même
+!.gitignore
+
+# Autoriser uniquement ces fichiers au niveau racine
+!main.py
+!client.py
